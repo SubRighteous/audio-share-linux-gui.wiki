@@ -1,7 +1,7 @@
 # Introduction
 
 The following steps will build the project.
-* If you’ve already [created a Python virtual environment](https://github.com/SubRighteous/audio-share-linux-gui/wiki/make-an-python-virutal-enviroment-and-activate) and [installed dependencies](https://github.com/SubRighteous/audio-share-linux-gui/wiki/install-dependencies), you can skip directly to [Run build.sh](https://github.com/SubRighteous/audio-share-linux-gui/wiki/run-buildsh).
+* If you’ve already [created a Python virtual environment](https://github.com/SubRighteous/audio-share-linux-gui/wiki/Build-from-Source#make-an-python-virutal-enviroment-and-activate) and [installed dependencies](https://github.com/SubRighteous/audio-share-linux-gui/wiki/Build-from-Source#install-dependencies), you can skip directly to [Run build.sh](https://github.com/SubRighteous/audio-share-linux-gui/wiki/Build-from-Source#run-buildsh).
 
 These steps assume that you have already cloned the project.
 
