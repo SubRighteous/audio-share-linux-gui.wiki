@@ -3,30 +3,30 @@
 The following steps will build the project.
 * If you’ve already [created a Python virtual environment](https://github.com/SubRighteous/audio-share-linux-gui/wiki/_new#make-an-python-virutal-enviroment-and-activate) and [installed dependencies](https://github.com/SubRighteous/audio-share-linux-gui/wiki/_new#install-dependencies), you can skip directly to [Run build.sh](https://github.com/SubRighteous/audio-share-linux-gui/wiki/_new#run-buildsh).
 
-
+These steps assume that you have already cloned the project.
 
 ### Go to the project directory
 ```bash
 cd audio-share-linux-gui-main
 ```
 ### Download the latest version of as-cmd 
-Download the 'as-cmd' executable from https://github.com/mkckr0/audio-share/releases
+Download the `as-cmd` executable from https://github.com/mkckr0/audio-share/releases
 ```bash
 wget https://github.com/mkckr0/audio-share/releases/download/v0.3.4/audio-share-server-cmd-linux.tar.gz
 ```
-### Extract to the "src" folder
+### Extract to the `src` folder
 ```bash
 tar -xf audio-share-server-cmd-linux.tar.gz --strip-components 2
 ```
-Move "as-cmd" to the "src" folder
+Move `as-cmd` to the `src` folder
 ```bash
 mv as-cmd ./src/as-cmd
 ```
-### Make an python virutal enviroment and Activate
+### Make an python virtual environment and Activate
 ```bash
 python -m venv .venv
 ```
-Activate the python venv
+Activate the virtual environment
 ```bash
 source .venv/bin/activate
 ```
@@ -38,4 +38,4 @@ pip install -r requirements.txt
 ```bash
 ./build.sh
 ```
-After running build.sh the system will run the nuitka command to build the project as sudo. Then the script will prompt the user if they want to create the .desktop file for the application. If yes, a .desktop file will be created at the project root and a prompt will asked them if they want this file to be moved to "~./.local/share/applications/" folder.
+After running build.sh, the script will use `nuitka` (with sudo) to build the project. Then the script will prompt the user if they want to create the .desktop file for the application. If you choose yes, it will generate a .desktop file at the project root and ask if you want to move it to the `~./.local/share/applications/` folder.
